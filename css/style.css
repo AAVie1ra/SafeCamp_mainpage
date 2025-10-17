@@ -1,0 +1,596 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Roboto:ital,wght@0,900;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.flex {
+    display: flex;
+}
+
+body {
+    background-color: aliceblue;
+}
+
+/* inicio navbar */
+a {
+    color: #fffdfd;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover {
+    opacity: 0.6;
+}
+
+.logo img {
+    width: 280px;
+    height: auto;
+    padding-left: 20px;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    transition: box-shadow 0.3s ease;
+}
+
+
+header.scrolled {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: "Roboto", sans-serif;
+    background: linear-gradient(to bottom, #ff3131, #ff914d);
+    height: 8vh;
+    padding: 0 5%;
+}
+
+
+.nav-list {
+    list-style: none;
+    display: flex;
+}
+
+.nav-list li {
+    letter-spacing: 3px;
+    margin-left: 32px;
+}
+
+#aplicacao:hover{
+    text-decoration: underline;
+}
+
+/* Icone de menu :) mó legal */
+
+.mobile-menu {
+    display: none;
+    cursor: pointer;
+}
+
+
+.mobile-menu div {
+    width: 32px;
+    height: 2px;
+    background: #fff;
+    margin: 8px;
+    transition: 0.3s;
+}
+
+
+
+/* Fim da navbar */
+
+/*Conteudo*/
+/*Conjunto 1*/
+.conteudo{
+    margin-top: 8vh;
+}
+
+.conteudo .conj-1 {
+    display: flex;
+    margin-left: 10%;
+}
+
+/*Paragrafo motivador*/
+#fraseMotivadora {
+    font-family: "DM Serif Text", serif;
+    font-weight: 900;
+    font-size: 70px;
+    margin-top: 8%;
+    animation: queda 1s ease-out forwards;
+}
+
+#fraseMotivadora span {
+    font-size: 80px;
+    color: #ec7022;
+}
+
+@keyframes queda {
+    0% {
+        transform: translateY(-200px);
+        opacity: 0;
+    }
+
+    60% {
+        transform: translateY(20px);
+        /* simula quicar */
+        opacity: 1;
+    }
+
+    80% {
+        transform: translateY(-5px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/*Fim do paragrafo motivador*/
+
+/*Carousel*/
+#carouselExampleAutoplaying {
+    margin-left: 5%;
+    margin-top: 8%;
+    width: 45%;
+}
+
+.carousel-inner {
+    border-radius: 30px;
+}
+
+/*Fim do carousel*/
+
+
+/*Fim do Conjunto 1*/
+
+/* about */
+
+.about {
+    background: linear-gradient(to right, #ff3131, #ff914d);
+    font-family: "Open Sans", sans-serif;
+    color: #000000;
+    margin-top: 300px;
+    margin-left: 350px;
+    margin-right: 350px;
+    height: 730px;
+    border-radius: 30px;
+    margin-bottom: 290px;
+}
+
+.about h2 {
+    font-family: "Roboto", sans-serif;
+    color: #000000;
+    margin-left: 470px;
+    margin-bottom: -240px;
+    font-size: 70px;
+    padding-top: 22px;
+}
+
+.about div {
+    padding: 0px 100px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.about div p {
+    margin-top: 100px;
+    text-align: justify;
+    padding: 150px;
+    font-size: 27px;
+}
+
+.about p a {
+    font-family: "Roboto", sans-serif;
+    color: #000000;
+    text-decoration: underline;
+    transition: 0.2s;
+    font-weight: bold;
+    font-size: 35px;
+}
+
+.about p a:hover {
+    color: #ebb1b1;
+    text-decoration: none;
+}
+
+/*Serviços*/
+.servicos h2 {
+    font-family: "Roboto", sans-serif;
+    color: #ec7022;
+    text-align: center;
+    font-size: 70px;
+    margin-bottom: 30px;
+}
+
+#carouselExampleCaptions {
+    width: 70%;
+    margin-left: 15%;
+    margin-bottom: 138px;
+}
+
+#aplicacao_carrosel{
+    text-decoration: underline;
+}
+
+
+/*Footer*/
+footer {
+    margin-top: 1%;
+    background: linear-gradient(to top, #ff3131, #ff914d);
+    font-family: "Roboto", sans-serif;
+}
+
+.centralizacao {
+    margin-left: 42%;
+}
+
+.centralizacao p {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 600;
+}
+
+/*Fim do footer*/
+
+/*Responsividade*/
+/* Responsividade navbar */
+@media (max-width: 999px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .nav-list {
+        /*position: absolute;*/
+        position: fixed;
+        z-index: 10;
+        top: 8vh;
+        right: 0;
+        width: 50vw;
+        height: 92vh;
+        background: linear-gradient(to top, #ff3131, #ff914d);
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+        transform: translateX(100%);
+        transition: transform 0.3s ease-in;
+    }
+
+    .nav-list li {
+        margin-left: 0;
+        opacity: 0;
+    }
+
+    .mobile-menu {
+        display: block;
+    }
+
+}
+
+.nav-list.active {
+    transform: translateX(0);
+}
+
+@keyframes navLinkFade {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+
+    }
+}
+
+.mobile-menu.active .line1 {
+    transform: rotate(-45deg) translate(-8px, 8px);
+}
+
+.mobile-menu.active .line2 {
+    opacity: 0;
+}
+
+.mobile-menu.active .line3 {
+    transform: rotate(45deg) translate(-5px, -7px);
+
+}
+
+/* Fim da responsividade navbar */
+
+
+@media (max-width: 1680px) {
+    .conj-1 {
+        margin-right: 5%;
+    }
+
+    #fraseMotivadora {
+        font-size: 360%;
+    }
+
+    .carousel-inner {
+        width: 122%;
+    }
+
+    #carouselExampleCaptions {
+        width: 70%;
+        margin-left: 7.5%;
+        margin-bottom: 48px;
+    }
+
+    .centralizacao {
+        margin-left: 40%;
+    }
+
+    .carousel-control-next {
+        margin-right: -140px;
+    }
+
+    .servicos-next {
+        margin-right: -250px;
+    }
+
+    .carousel-indicators {
+        margin-left: 410px;
+    }
+
+    .about h2 {
+        font-family: "Roboto", sans-serif;
+        margin-left: 320px;
+        margin-bottom: -240px;
+        font-size: 70px;
+        padding-top: 22px;
+    }
+
+    .about div p {
+        margin-top: 100px;
+        text-align: justify;
+        padding: 150px;
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 1586px) {
+    .conj-1 {
+        margin-right: 10%;
+    }
+
+    #fraseMotivadora {
+        font-size: 58px;
+    }
+
+    .carousel-inner {
+        width: 122%;
+    }
+
+
+}
+
+@media (max-width: 1433px) {
+    #fraseMotivadora {
+        font-size: 51px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .conteudo .conj-1 {
+        display: block;
+    }
+
+    #fraseMotivadora {
+        font-size: 58px;
+        text-align: center;
+    }
+
+    #carouselExampleAutoplaying {
+        width: 76%;
+        padding-right: 20px;
+    }
+
+    .carousel-control-next {
+        margin-right: -109px;
+    }
+}
+
+
+@media (max-width: 1440px) {
+    
+
+    #fraseMotivadora span {
+        font-size: 80px;
+    }
+
+    #carouselExampleAutoplaying{
+        margin-top: 100px;
+    }
+
+    .about {
+        width: 800px;
+        height: 680px;
+        margin-left: 20%;
+    }
+
+    .about h2{
+        color: #0a0a09;
+        margin-left: 275px;
+        margin-bottom: -240px;
+        font-size: 55px;
+        padding-top: 22px;
+    }
+
+    .about div p {
+        margin-top: 250px;
+        text-align: justify;
+        padding: 10px;
+        font-size: 22px;
+    }
+
+    .carousel-control-next{
+        margin-right: -100px;
+    }
+
+     .carousel-indicators{
+        margin-left: 335px;
+    }
+
+}
+
+@media (max-width: 1024px){
+    .about {
+        width: 730px;
+        margin-left: 14.5%;
+    }
+
+    .about h2{
+        color: #0a0a09;
+        margin-left: 245px;
+        margin-bottom: -240px;
+        font-size: 55px;
+        padding-top: 22px;
+    }
+
+    .about div p {
+        margin-top: 250px;
+        text-align: justify;
+        padding: 10px;
+        font-size: 22px;
+    }
+
+    .centralizacao {
+        margin-left: 35%;
+    }
+
+    .carousel-indicators{
+        margin-left: 270px;
+    }
+}
+
+@media (max-width: 425px){
+    body{
+        width: 426px;
+    }
+   
+    .conj-1{
+        margin-right: -325px;
+    }
+
+    #fraseMotivadora{
+        margin-left: 4%;
+        font-size: 50px;
+        width: 290px;
+        margin-bottom: -70px;
+    }
+
+    .carousel-inner{
+      width: 75%;
+      margin-left: -11.5%;
+      margin-bottom: -250px;
+    }
+
+    .carousel-control-prev-icon{
+        margin-left: -130px;
+    }
+
+    .carousel-control-next{
+        margin-right: 205px;
+    }
+
+    .about{
+        margin-left: 10px;
+        margin-bottom: 30px;
+        height: 770px;
+        width: 95%;
+    }
+
+    .about h2{
+        margin-left: 20%;
+        margin-bottom: -280px;
+    }
+
+    .about div{
+        padding: 30px;
+    }
+
+    .about div p{
+        font-size: 20px;
+    }
+
+    #about-section p a{
+        font-size: 27px;
+    }
+
+    .carousel-servicos{
+      width: 130%;
+      margin-left: -4.5%;
+    }
+
+    .servicos-next{
+        margin-right: -60px;
+    }
+
+    .servicos-prev{
+        margin-left: 65px;
+    }
+
+    footer{
+        margin-top: 300px;
+    }
+
+    .centralizacao{
+        margin-left: 13%;
+    }
+}
+
+@media (max-width: 393px){
+    #fraseMotivadora{
+        margin-left: 10px;
+    }
+
+    .carousel-conj1{
+        margin-left: -12.8%;
+        width: 71%;
+    }
+
+    .carousel-control-prev-icon{
+        margin-left: -170px;
+    }
+
+    .carousel-control-next{
+        margin-right: 220px;
+    }
+
+    .about{
+        margin-left: 8.5px;
+        width: 88%;
+        height: 870px;
+    }
+
+    .servicos h2{
+        font-size: 45px;
+        margin-right: 40px;
+    }
+
+    .carousel-servicos{
+        margin-left: -5.7%;
+        width: 122%;
+    }
+
+    .servicos-next{
+        margin-right: -50px;
+    }
+
+    .centralizacao{
+        margin-left: 10%;
+    }
+}
